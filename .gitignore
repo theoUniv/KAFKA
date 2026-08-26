@@ -1,0 +1,17 @@
+# Distribution Kafka (téléchargée par scripts/kafka_up.sh)
+.kafka/
+
+# Environnement Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Données locales / état Spark
+data/
+checkpoints/
+spark-warehouse/
+.ivy2/
+
+# Divers
+.DS_Store
+*.log
